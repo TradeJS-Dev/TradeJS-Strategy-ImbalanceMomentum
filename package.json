@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-imbalance-momentum",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Looks for a price gap between the first and third candles in a three-candle, four-hour setup.",
   "keywords": [
     "ai",
