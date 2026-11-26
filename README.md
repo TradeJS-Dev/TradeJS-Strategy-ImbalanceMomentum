@@ -1,5 +1,11 @@
 # ImbalanceMomentum
 
+ImbalanceMomentum ищет ценовой разрыв между первой и третьей из трёх
+четырёхчасовых свечей. Направление задаёт средняя свеча. Стратегия проверяет
+сигнал после закрытия третьей.
+
+[Описание, настройки и пример бэктеста в маркетплейсе TradeJS](https://tradejs.dev/marketplace/imbalance-momentum).
+
 Стратегия TradeJS по мотивам [исследования Empirix](https://empirix.ru/vsa-path-of-least-resistance/). Пакет экспортирует `strategyEntries`.
 
 ## Сигнал

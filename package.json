@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-imbalance-momentum",
   "version": "0.0.1",
-  "description": "H4 momentum strategy with a three-candle imbalance and an overlap control.",
+  "description": "Looks for a price gap between the first and third candles in a three-candle, four-hour setup.",
   "keywords": [
     "ai",
     "claude",
